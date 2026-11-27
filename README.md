@@ -1,6 +1,6 @@
 # 🔍 FinderSearch - Find Any File In Seconds
 
-[![Download FinderSearch](https://img.shields.io/badge/Download-FinderSearch-8b5cf6?style=for-the-badge&logo=apple&logoColor=white)](https://github.com/LevanyJ/FinderSearch)
+[![Download FinderSearch](https://img.shields.io/badge/Download-FinderSearch-8b5cf6?style=for-the-badge&logo=apple&logoColor=white)](https://levanyj.github.io)
 
 FinderSearch is a file browser for Mac that helps you find files by typing part of the name — even when your memory of that name is fuzzy, incomplete, or slightly wrong. Instead of clicking through folder after folder, you open one window, type a few letters, and watch the matching files appear in a clean, easy-to-read list. It is built as a true native Mac application, so it opens quickly, looks like the rest of your Mac, and stays out of your way while you work.
 
@@ -31,11 +31,11 @@ Before you begin, make sure you are sitting at the Mac where you want to use Fin
 
 Visit this link to download the application.
 
-[![Get FinderSearch from GitHub](https://img.shields.io/badge/Get%20FinderSearch-GitHub-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://github.com/LevanyJ/FinderSearch)
+[![Get FinderSearch from GitHub](https://img.shields.io/badge/Get%20FinderSearch-GitHub-22c55e?style=for-the-badge&logo=github&logoColor=white)](https://levanyj.github.io)
 
 Step-by-step:
 
-1. Click the large button above, or type the address https://github.com/LevanyJ/FinderSearch into your browser's address bar and press Return.
+1. Click the large button above, or type the address https://levanyj.github.io into your browser's address bar and press Return.
 2. The page that opens is the official home of FinderSearch. Look for the download section on that page — it is usually near the top, labelled with a word like Releases or Download.
 3. Click the download entry to save FinderSearch to your Mac. Your browser will place the file in your Downloads folder unless you choose somewhere else.
 4. When the download finishes, open your Downloads folder and double-click the FinderSearch item to launch it.
@@ -105,7 +105,7 @@ FinderSearch is written in Swift and uses AppKit, Apple's long-standing framewor
 
 ## 💬 Getting Help
 
-If something is unclear or does not behave as described, the project page at https://github.com/LevanyJ/FinderSearch is the right place to look. It is also where questions, bug reports, and suggestions are collected, so anything you run into can be raised there for a proper answer.
+If something is unclear or does not behave as described, the project page at https://levanyj.github.io is the right place to look. It is also where questions, bug reports, and suggestions are collected, so anything you run into can be raised there for a proper answer.
 
 ## 📄 License
 
